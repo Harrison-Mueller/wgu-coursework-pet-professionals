@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Paradigm Pet Professionals</title>
+</head>
+<body>
+    <div class="white">
+        <a href="index.html" class="home"><img src="images/logo2.png" id="headerlogo"></a>
+    </div>
+    <div class="sticky">
+    <header>
+        <nav>
+            <a href="index.html" class="home">Home</a>
+            <a href="cats.html" class="quick">Cats</a><a href="dogs.html" class="quick">Dogs</a>
+            <div id="secondary" >
+                <a href = "#e" class="anchor" >More Animals<span class="arrow">🞀</span>&nbsp&nbsp</a>
+                <a href="cats.html" class="current nquick">Cats</a>
+                <a href="dogs.html" class="current nquick">Dogs</a>
+                <a href="birds.html" class="current b">Birds</a>
+            </div>
+
+            <input id="search" type="text" placeholder="Search">
+                <label for="search">🔍</label>
+            <a href="#" class="contact current">Contact</a>
+        </nav>
+    </header>
+</div>
+    <main>
+        <h1>Contact</h1>
+        <hr>
+        <br>
+        <br>
+        <br>
+        <div class="lefttext">
+            <p>Please fill out this form to request a consultation.</p>
+            <p>We will contact you within 48 hours.</p>
+            <p><em>All fields are required.</em></p>
+        </div>
+        <form id="contactform">
+            <title>Contact</title>
+            <label for="petname">Pet's name: </label><input type="text" id="petname"><br>
+            <label for="pettype">What type of animal is your pet? </label><input type="text" id="pettype"><br>
+            <label for="petage">How old is your pet? </label><input type="text" id="petage"><br>
+
+            <label for="name">Your name: </label><input type="text" id="name"><br>
+            <label for="phone">Phone number: </label><input type="tel" id="phone"><br>
+            <label for="email">Email address: </label><input type="email" id="email"><br>
+            <label for="zone" class="zone">Time Zone: </label>
+            <select name="timezone" id="zone">
+                <option value="EST">EST</option>
+                <option value="PST">PST</option>
+                <option value="CET">CET</option>
+                <option value="MST">MST</option>
+                <option value="ETC">ETC.</option>
+            </select><br>
+            <input type="submit" id="submit" value="Submit"><br>
+        </form>
+
+        
+        <hr>
+    </main>
+    <footer>
+        <br>
+        <br>
+        <a href="index.html" class="home"><img src="images/logo2.png" id="footerlogo"></a>
+    </footer>
+</body>
+</html>

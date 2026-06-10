@@ -1,0 +1,480 @@
+
+:root {
+    --midnight: #003B6D;
+    --sky: #6699CC;
+    --dim: #676767;
+    --silver: #BDBDBD;
+}
+
+html {
+    scroll-behavior: smooth; 
+    font-family: sans-serif;
+    font-size: large;
+}
+
+.white {
+    background-color: white;
+}
+
+header {
+    margin: auto;
+    background-color: white;
+}
+
+
+#headerlogo {
+    width: 100px;
+    margin: 7px;
+    margin-left: 15px;
+    transition: 0.2s;
+}
+
+#headerlogo:hover {
+    transform: scale(1.1, 1.1);
+}
+
+.current {
+    transform: scale(1.1, 1.1) translate(0, 4%);
+    background-color: var(--sky);
+    border-radius: 0 0 5px 5px;
+}
+
+h1 {
+    margin-left: 25px;
+}
+
+body {
+    background-image: linear-gradient(to right, var(--silver) 10%, var(--dim) 14%, var(--dim) 86%, var(--silver) 90%);
+    
+    margin:0;
+}
+
+@media only screen and (min-width: 1100px) {
+    main {
+        width: 75%;
+    } 
+}
+
+main {
+    margin: auto;
+    padding-top: 50px;
+    background-color: white;
+}
+
+.sticky {
+    position: sticky;
+    top:0;
+    left:0;
+    right:0;
+    z-index:9999;
+}
+nav {
+    background-color: var(--midnight);
+    height: 46px;
+}
+
+
+nav a {
+    float: left;
+    color: white;
+    text-decoration-line: none;
+    align-items: center;
+    font-size: medium;
+    
+    background-color: var(--midnight);
+    text-align: center;
+    padding: 14px 0;
+    margin: 0 0;
+    height: 18px;
+    width: 80px;
+    transition: font-size 0.2s;
+}
+
+@media only screen and (max-width: 900px) {
+    nav a.quick {
+        display: none;
+    }
+}
+
+
+#secondary {
+    
+    user-select: none;
+    cursor:pointer;
+    position: relative;
+    display: block;
+    
+    float: left;
+    color: white;
+    align-items: center;
+    font-size: medium;
+    
+    background-color: var(--midnight);
+    text-align: center;
+    align-items: center;
+    padding: 0 0;
+    margin: 0 0;
+    margin-left: 10px;
+    margin-right: 15px;
+    width: 150px;
+    transition: font-size 0.2s;
+}
+
+#secondary a ~ a{
+    display: none;
+    float: left;
+    color: white;
+    align-items: center;
+    font-size: medium;
+    
+    background-color: var(--midnight);
+    text-align: center;
+    padding: 14px 0;
+    margin: 0 0;
+    height: 18px;
+    width: 100%;
+}
+
+.arrow {
+    position: absolute;
+    margin-left: 3px;
+    transform: rotate(0deg) translate(0, -2px);
+    transition: 0.1s ease-in;
+}
+
+#secondary:focus-within .arrow{
+    transform: rotate(-90deg);
+}
+
+#secondary a:nth-child(1) {
+    display: block;
+
+    width: 100%;
+    height: 18px;
+    padding: 14px 0;
+    margin-top: 0;
+    text-align: center;
+    align-items: center;
+}
+
+#secondary a:nth-last-child(1) {
+    border-radius: 0 0 5px 5px;
+}
+
+#secondary:focus-within a.b{
+    display: block;
+}
+
+@media only screen and (max-width: 900px) {
+    #secondary:focus-within a.nquick{
+        display: block;
+    }
+}
+
+
+#secondary:focus-within {
+    border-radius: 0 0 5px 5px;
+}
+
+.anchor:hover {
+    font-size: large;
+    background-color: var(--midnight);
+}
+
+#secondary a ~ a:hover {
+    font-size: large;
+    background-color: var(--sky);
+}
+
+#secondary:focus-within a.anchor {
+    font-size: large;
+    border-radius: 0 0 5px 5px;
+}
+
+/* main a {
+    color: var(--sky);
+
+}
+
+main a:visited {
+    color: var(--midnight);
+} */
+
+main a:hover {
+    color: rgb(89, 89, 176);
+}
+
+
+
+footer a {
+    text-decoration: none;
+}
+
+@media only screen and (min-width: 620px) {
+    nav a.home {
+        margin-right: 40px;
+    }
+}
+nav a.animal {
+    margin: 0 0;
+    
+}
+nav a.contact {
+    margin-right: 20px;
+    float: right;
+}
+
+nav a:hover {
+    /* border: solid white;
+    border-width: 2px 0px 0px 0px; */
+    font-size: large;
+    background-color: var(--sky);
+}
+
+
+nav label {
+    font-size: 12pt;
+    position: absolute;
+    color: rgba(1, 1, 1, 0.5);
+    transform: translate(-195px, 11px);
+}
+
+nav input {
+    color: black;
+    padding: 5px 3px;
+    padding-left: 25px;
+    margin: 8px 10px;
+}
+@media only screen and (max-width: 600px) {
+    nav a.contact {
+        display: none;
+    }
+    nav input {
+        width: 40px; 
+        margin-left: -15px;
+    }
+    nav label {
+        transform: translate(-80px, 11px);
+    }
+}
+body p.meap {
+    margin-bottom: 80px;
+    margin-top: 80px;
+    margin-left: 10%;
+    width: 30%;
+}
+
+body ul{
+    margin-left: 5%;
+}
+
+.floatleft {
+    clear: both;
+    float: left;
+    margin-left: 11%;
+    width: 30%;
+}
+
+
+.floatleft img, .floatright img {
+    width: 100%;
+    margin: 80px auto;
+}
+
+.floatleft img.top, .floatright img.top {
+    width: 100%;
+    margin-top: 0;
+}
+
+.floatright {
+    clear: both;
+    float: right;
+    margin-right: 11%;
+    width: 30%;
+}
+
+.lefttext {
+    float: left;
+    margin-left: 10%;
+    width: 40%;
+}
+
+.righttext {
+    float: right;
+    margin-right: 10%;
+    width: 40%;
+}
+
+@media only screen and (max-width: 800px) {
+    .floatleft, .floatright {
+        display: none;
+    }
+
+    .lefttext, .righttext {
+        width: 80%;
+        margin: auto;
+        clear: both;
+        float: none;
+    }
+}
+
+div.clear {
+    clear: both;
+}
+div.break {
+    clear: both;
+    padding-bottom: 100px;
+}
+
+hr {
+    border-style: dashed;
+    margin: 0 0;
+}
+
+footer {
+    clear: both;
+    background-color: white;
+    padding-bottom: 30px;
+    
+}
+
+div.mainend {
+    margin: 0 auto;
+    background-color: var(--dim);
+    height: 5px;
+    margin-top: 100px;
+}
+footer h2 {
+    margin: 30px auto;
+    margin-top: 0;
+    padding-top: 30px;
+}
+footer button {
+    margin: 30px auto;
+}
+
+footer a {
+    margin: 30px auto;
+}
+footer img {
+    margin: 30px auto;
+}
+
+footer * {
+    display: block;
+    text-align: center;
+}
+
+footer button {
+    cursor: pointer;
+    padding: 10px 20px;
+    font-size: large;
+
+    background-color: var(--midnight);
+    color: white;
+    border-radius: 15px;
+    border-style:solid;
+    border-width: 3px;
+    border-color: var(--midnight);
+    transition: 0.2s;
+}
+footer button:hover {
+    transform: scale(1.1, 1.1);
+    background-color: var(--sky);
+}
+
+
+#footerlogo {
+    width: 150px;
+    margin-top: 50px;
+    transition: 0.2s;
+}
+
+#footerlogo:hover {
+    transform: scale(1.1, 1.1);
+}
+
+
+h1:hover {
+    /* transform: scale(1.1, 1.1); */
+}
+
+#contactform {
+    position: relative;
+    display: block;
+    width: 50%;
+    max-width: 500px;
+    margin: 150px auto;
+    margin-left: 10%;
+    padding: 20px 50px;
+    border: 1px solid grey;
+    border-radius: 20px;
+}
+
+#contactform:hover  {
+    border-color: black; 
+}
+
+#contactform label {
+    cursor:text;
+    display: block;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    user-select: none;
+}
+
+#contactform input {
+    position: absolute;
+    display: block;
+    left: 70px;
+    right: 70px;
+    transition: padding 0.1s;
+}
+#contactform input:hover {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+#contactform select {
+    transition: 0.1s;
+}
+#contactform select:hover {
+    transition: 0.1s;
+    padding: 4px;
+}
+
+
+#contactform input:focus-visible {
+    border: 3px solid var(--midnight);
+    outline: none;
+
+}
+
+
+#contactform input#submit {
+    position: static;
+    margin: 30px auto;
+    margin-right: 10%;
+    margin-bottom: 0px;
+    padding: 5px 30px;
+    border-width: 3px;
+    border-color: var(--midnight);
+    color: white;
+    background-color: var(--midnight);
+    border-radius: 5px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+#contactform input#submit:hover {
+    background-color: var(--sky);
+    transform: scale(1.1, 1.1);
+}
+
+#contactform label.zone  {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 5px;
+}
+
+
+
